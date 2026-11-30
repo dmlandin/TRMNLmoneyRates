@@ -9,11 +9,11 @@
       },
       {
         "title": "SOFR",
-        "value": "3.95%"
+        "value": "3.98%"
       },
       {
         "title": "10-Year Treasury",
-        "value": "4.85%"
+        "value": "4.94%"
       },
       {
         "title": "Prime Rate",
@@ -21,47 +21,47 @@
       },
       {
         "title": "30-Year Treasury",
-        "value": "5.24%"
+        "value": "5.33%"
       },
       {
         "title": "Updated",
-        "value": "2026-11-30 03:50:46 MST"
+        "value": "2026-11-30 16:50:13 MST"
       }
     ],
     "fixedRates": [
       {
         "title": "Low Risk",
-        "value": "6.3%"
+        "value": "6.39%"
       },
       {
         "title": "Core",
-        "value": "7.35%"
+        "value": "7.44%"
       },
       {
         "title": "High Risk",
-        "value": "8.75%"
+        "value": "8.84%"
       }
     ],
     "floatingRates": [
       {
         "title": "Low Risk",
-        "value": "5.6%"
+        "value": "5.63%"
       },
       {
         "title": "Core",
-        "value": "6.45%"
+        "value": "6.48%"
       },
       {
         "title": "High Risk",
-        "value": "7.75%"
+        "value": "7.78%"
       }
     ],
     "asOf": {
-      "Fed Funds Rate": "2026-11-26",
-      "SOFR": "2026-11-25",
-      "10-Year Treasury": "2026-11-25",
+      "Fed Funds Rate": "2026-11-27",
+      "SOFR": "2026-11-27",
+      "10-Year Treasury": "2026-11-27",
       "Prime Rate": "2026-11-23",
-      "30-Year Treasury": "2026-11-25"
+      "30-Year Treasury": "2026-11-27"
     }
   }
 }
